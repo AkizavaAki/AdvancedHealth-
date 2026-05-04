@@ -1,0 +1,13 @@
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\bin\Debug\net10.0\AdvancedHealthMod.deps.json
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\bin\Debug\net10.0\AdvancedHealthMod.dll
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\bin\Debug\net10.0\AdvancedHealthMod.pdb
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net10.0\AdvancedHealthMod.csproj.AssemblyReference.cache
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net10.0\AdvancedHealthMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net10.0\AdvancedHealthMod.AssemblyInfoInputs.cache
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net10.0\AdvancedHealthMod.AssemblyInfo.cs
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net10.0\AdvancedHealthMod.csproj.CoreCompileInputs.cache
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net10.0\AdvancedHealthMod.dll
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net10.0\refint\AdvancedHealthMod.dll
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net10.0\AdvancedHealthMod.pdb
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net10.0\ref\AdvancedHealthMod.dll
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\bin\Debug\net10.0\assets\advancedhealth\player-health.json

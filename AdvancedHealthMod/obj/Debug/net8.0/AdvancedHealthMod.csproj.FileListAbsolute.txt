@@ -1,0 +1,5 @@
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net8.0\AdvancedHealthMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net8.0\AdvancedHealthMod.AssemblyInfoInputs.cache
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net8.0\AdvancedHealthMod.AssemblyInfo.cs
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net8.0\AdvancedHealthMod.csproj.CoreCompileInputs.cache
+C:\Users\nogam\source\repos\AdvancedHealthMod\AdvancedHealthMod\obj\Debug\net8.0\AdvancedHealthMod.csproj.AssemblyReference.cache

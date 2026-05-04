@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "advancedhealth",
+  "name": "Advanced Health",
+  "authors": ["Hand and Mind"],
+  "description": "Limb health system for Vintage Story",
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "1.22.0"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "op": "add",
+    "path": "/server/behaviors/-",
+    "value": { "code": "limbhealth" },
+    "file": "entity/humanoid/player.json"
+  },
+  {
+    "op": "add",
+    "path": "/client/behaviors/-",
+    "value": { "code": "limbhealth" },
+    "file": "entity/humanoid/player.json"
+  }
+]
